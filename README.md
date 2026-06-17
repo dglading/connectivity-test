@@ -1,5 +1,5 @@
 # connectivity-test
- Connectivity test script for a Linux workload in AWS via Zscaler Internet Access
+ Connectivity test script for a Linux workload  via Zscaler Internet Access
 Prompts the user to test 100 popular, mainstream websites using either HTTP or HTTPS.
 
 Usage:
